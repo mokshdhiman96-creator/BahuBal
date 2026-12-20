@@ -1,0 +1,3 @@
+Esp32 s3
+A screen for view given by camera 
+LCD i2c(FOR getting the data from the MPU 6050)
