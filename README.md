@@ -8,14 +8,20 @@ This is an prototype missile project made with basic tech
 ## Information
 
 I had made this project to learn about areospace,areodynamics and working of an rocket/missile
+
 The other reason was to devlope my own made rocket/missile that I can show to friends 
 
 ## How to make it?
 if you want to make an missile/rocket based on this then
+
 1.3d print or use an PVC pipe for the long cylendrical body 
+
 2.3D print the Nose cone design
+
 3.Use PVC to make the fins
+
 4.Then 3D print the thruster
+
 
 
 
